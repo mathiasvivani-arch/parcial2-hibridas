@@ -52,7 +52,7 @@ img/                # imágenes servidas por el backend en /img
 
 ## Cómo levantar el proyecto
 
-Requisitos: Node.js 20+ y una base MongoDB (local o Atlas).
+Requisitos: Node.js 22.9+ y una base MongoDB (local o Atlas).
 
 ### 1. Backend
 
