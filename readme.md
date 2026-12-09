@@ -4,6 +4,16 @@ Aplicación full stack sobre **fútbol**: ligas, clubes y jugadores.
 El público puede ver los jugadores de cada liga (con filtro por posición); los usuarios registrados pueden
 administrar (alta, edición y baja) clubes y jugadores.
 
+## Sitio publicado
+
+| Parte | Dónde | Link |
+|-------|-------|------|
+| Frontend (React) | Vercel | https://parcial2-hibridas.vercel.app |
+| Backend (API REST) | Render | https://parcial2-hibridas.onrender.com/api/clubes |
+| Base de datos | MongoDB Atlas | — |
+
+El plan gratuito de Render apaga el servidor tras un rato sin uso: la primera carga puede tardar alrededor de un minuto.
+
 ## Páginas del frontend
 
 | Ruta | Acceso | Descripción |
